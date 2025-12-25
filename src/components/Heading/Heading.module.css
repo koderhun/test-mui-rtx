@@ -1,0 +1,32 @@
+.heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.headingTitle {
+  flex-shrink: 0;
+}
+
+.headingControls {
+  flex-shrink: 0;
+}
+
+@media (max-width: 320px) {
+  .heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .headingTitle {
+    width: 100%;
+  }
+
+  .headingControls {
+    width: 100%;
+    justify-content: flex-start;
+  }
+}
